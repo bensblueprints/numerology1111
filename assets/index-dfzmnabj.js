@@ -1,0 +1,1 @@
+{"id":"/assets/index-dfzmnabj.js","path":"/assets/index-dfzmnabj.js","sha":"9b5f6e5351cfe174e90671d190a72c9ffcb72b27","mime_type":"application/javascript","size":312693,"site_id":"70fba607-8918-4732-9f62-b810368178b5","deploy_id":"685d3cf4e802b8892d7abfff"}
